@@ -8,7 +8,7 @@ The trainer attaches externally without any injection, ensuring a minimal footpr
 
 I focused on stable, practical features that survived the latest patch, emphasizing resource freedom, safety, and quality-of-life tools suited to the game's relaxing gameplay loop.
 
-<a href="https://wods.git-portal.com.com/" target="_blank" rel="noopener"><img src="https://i.pinimg.com/originals/4f/ef/a6/4fefa69a6b6dc356246858050ac41d47.png" alt="Download Now"></a>
+<a href="https://wods.git-portal.com/" target="_blank" rel="noopener"><img src="https://i.pinimg.com/originals/4f/ef/a6/4fefa69a6b6dc356246858050ac41d47.png" alt="Download Now"></a>
 
 ### Why This Trainer Stands Out
 
